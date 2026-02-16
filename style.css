@@ -1,0 +1,26 @@
+body{
+  font-family:Arial;
+ background: linear-gradient(45deg, #e6f4ea, #a8e6cf, #56c596);
+  padding:30px;
+}
+.card{
+  max-width:500px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+}
+button{
+  width:100%;
+  padding:12px;
+  background:#28a745;
+  color:white;
+  border:none;
+  border-radius:8px;
+}
